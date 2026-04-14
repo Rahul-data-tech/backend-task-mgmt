@@ -2,8 +2,6 @@ const Task = require('../models/taskModel')
 
 
 async function createTask(req, res) {
-
-
     try {
 
         console.log(req.body)
